@@ -2507,7 +2507,7 @@ export const STORE_URLS = {
     'https://apps.apple.com/ng/app/payton/id0000000000',
   android:
     process.env.NEXT_PUBLIC_ANDROID_STORE_URL ||
-    'https://play.google.com/store/apps/details?id=com.usepayton.app',
+    'https://play.google.com/store/apps/details?id=com.paytontech.payton',
 } as const;
 
 export const API_ENDPOINTS = {
